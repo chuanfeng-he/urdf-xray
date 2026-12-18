@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184" height="20" role="img" aria-label="urdf-xray: physics A+ 100/100">
+  <title>urdf-xray: physics A+ 100/100</title>
+  <linearGradient id="s" x2="0" y2="100%">
+    <stop offset="0" stop-color="#bbb" stop-opacity=".1"/>
+    <stop offset="1" stop-opacity=".1"/>
+  </linearGradient>
+  <clipPath id="r">
+    <rect width="184" height="20" rx="3" fill="#fff"/>
+  </clipPath>
+  <g clip-path="url(#r)">
+    <rect width="68" height="20" fill="#1e293b"/>
+    <rect x="68" width="116" height="20" fill="#059669"/>
+    <rect width="184" height="20" fill="url(#s)"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="11">
+    <text x="34" y="14">urdf-xray</text>
+    <text x="126" y="14" font-weight="bold">physics A+ 100/100</text>
+  </g>
+</svg>

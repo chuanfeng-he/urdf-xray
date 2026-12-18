@@ -1,0 +1,271 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" width="880" height="520" role="img" aria-label="URDF X-Ray 3D Studio Showcase">
+  <defs>
+    <linearGradient id="bgSpace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060a12"/>
+      <stop offset="50%" stop-color="#0b1323"/>
+      <stop offset="100%" stop-color="#070b14"/>
+    </linearGradient>
+    <radialGradient id="vpGlow" cx="50%" cy="52%" r="48%">
+      <stop offset="0%" stop-color="#172a4a" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brandPill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="frustumFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.07"/>
+    </linearGradient>
+    <radialGradient id="comSphere" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="55%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer Dark-Glass Window -->
+  <rect width="880" height="520" rx="14" fill="url(#bgSpace)" stroke="#1e2d47" stroke-width="2"/>
+  <circle cx="435" cy="285" r="230" fill="url(#vpGlow)"/>
+
+  <!-- Top Studio Header Bar -->
+  <rect x="14" y="12" width="852" height="44" rx="10" fill="#0e1628" fill-opacity="0.90" stroke="#233554"/>
+  <circle cx="32" cy="34" r="5" fill="#f43f5e"/>
+  <circle cx="48" cy="34" r="5" fill="#f59e0b"/>
+  <circle cx="64" cy="34" r="5" fill="#10b981"/>
+  <rect x="82" y="22" width="90" height="24" rx="6" fill="url(#brandPill)"/>
+  <text x="127" y="38" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="11.5" font-weight="bold">URDF X-RAY</text>
+  <text x="184" y="33" fill="#f1f5f9" font-family="sans-serif" font-size="13" font-weight="bold">so101_wrist_cam</text>
+  <text x="184" y="47" fill="#8b9bb4" font-family="monospace" font-size="10.5">6 DoF · 8 links · 2.495 kg · 1 RGB-D cam</text>
+
+  <!-- Toolbar Active Toggle Pills -->
+  <rect x="434" y="22" width="76" height="24" rx="6" fill="#0c2d3f" stroke="#22d3ee"/>
+  <text x="472" y="38" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-size="10.5">X-Ray CoM</text>
+  <rect x="516" y="22" width="72" height="24" rx="6" fill="#0c2d3f" stroke="#22d3ee"/>
+  <text x="552" y="38" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-size="10.5">XYZ Axes</text>
+  <rect x="594" y="22" width="88" height="24" rx="6" fill="#0c2d3f" stroke="#22d3ee"/>
+  <text x="638" y="38" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-size="10.5">Cam Frustum</text>
+  <rect x="690" y="21" width="164" height="26" rx="13" fill="#092e26" stroke="#10b981"/>
+  <text x="772" y="38" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="11" font-weight="bold">Physics 100/100 (A+)</text>
+
+  <!-- Center 3D Perspective Ground Grid -->
+  <g stroke="#1b2d4b" stroke-width="1" opacity="0.85">
+    <line x1="250" y1="435" x2="430" y2="355"/>
+    <line x1="295" y1="452" x2="475" y2="372"/>
+    <line x1="340" y1="469" x2="520" y2="389"/>
+    <line x1="385" y1="486" x2="565" y2="406"/>
+    <line x1="430" y1="503" x2="610" y2="423"/>
+    <line x1="370" y1="355" x2="585" y2="438"/>
+    <line x1="330" y1="373" x2="545" y2="456"/>
+    <line x1="290" y1="391" x2="505" y2="474"/>
+    <line x1="250" y1="409" x2="465" y2="492"/>
+  </g>
+  <!-- Major grid axes -->
+  <line x1="340" y1="469" x2="520" y2="389" stroke="#2c4a78" stroke-width="1.6"/>
+  <line x1="330" y1="373" x2="545" y2="456" stroke="#2c4a78" stroke-width="1.6"/>
+
+  <!-- Global CoM Ground Stability Plumb Line & Target Dot -->
+  <line x1="436" y1="288" x2="436" y2="424" stroke="#10b981" stroke-width="1.8" stroke-dasharray="5,4"/>
+  <ellipse cx="436" cy="424" rx="14" ry="7" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-width="1.5"/>
+  <circle cx="436" cy="424" r="3.5" fill="#34d399"/>
+  <text x="456" y="430" fill="#34d399" font-family="monospace" font-size="10">Global CoM Plumb</text>
+
+  <!-- 6-DoF X-Ray Robot Manipulator Geometry -->
+  <!-- Base Pedestal Cylinder -->
+  <ellipse cx="385" cy="422" rx="44" ry="18" fill="#1e293b" fill-opacity="0.72" stroke="#64748b" stroke-width="1.3"/>
+  <path d="M341,396 L341,422 A44,18 0 0,0 429,422 L429,396 Z" fill="#1e293b" fill-opacity="0.48" stroke="#60a5fa" stroke-opacity="0.55"/>
+  <ellipse cx="385" cy="396" rx="44" ry="18" fill="#27374f" fill-opacity="0.58" stroke="#60a5fa" stroke-width="1.3"/>
+
+  <!-- Shoulder Turret (Link 1) -->
+  <rect x="362" y="352" width="46" height="44" rx="7" fill="#2563eb" fill-opacity="0.32" stroke="#60a5fa" stroke-width="1.3"/>
+
+  <!-- Upper Arm (Link 2 - inclined backward/upward) -->
+  <polygon points="370,356 398,350 374,230 346,236" fill="#94a3b8" fill-opacity="0.28" stroke="#93c5fd" stroke-width="1.4"/>
+
+  <!-- Forearm (Link 3 - reaching forward/right) -->
+  <polygon points="354,226 370,244 484,202 470,182" fill="#94a3b8" fill-opacity="0.28" stroke="#93c5fd" stroke-width="1.4"/>
+
+  <!-- Wrist Pitch + Roll (Links 4 & 5) -->
+  <polygon points="474,184 486,204 532,216 538,196" fill="#3b82f6" fill-opacity="0.34" stroke="#60a5fa" stroke-width="1.3"/>
+
+  <!-- Gripper End-Effector Jaws (Link 6) -->
+  <polygon points="534,197 530,215 574,228 578,214" fill="#f59e0b" fill-opacity="0.38" stroke="#fbbf24" stroke-width="1.4"/>
+  <line x1="575" y1="214" x2="594" y2="212" stroke="#fbbf24" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="572" y1="227" x2="591" y2="233" stroke="#fbbf24" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- Wrist RGB-D Camera Sensor Module -->
+  <polygon points="504,166 528,172 524,187 500,181" fill="#06b6d4" fill-opacity="0.48" stroke="#22d3ee" stroke-width="1.5"/>
+
+  <!-- Translucent 3D Wrist-Camera FOV Frustum Cone -->
+  <g>
+    <polygon points="526,178 634,142 650,214" fill="url(#frustumFill)" stroke="#22d3ee" stroke-opacity="0.7" stroke-width="1.2"/>
+    <polygon points="526,178 650,214 606,274" fill="url(#frustumFill)" stroke="#22d3ee" stroke-opacity="0.7" stroke-width="1.2"/>
+    <polygon points="526,178 634,142 590,196" fill="url(#frustumFill)" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1"/>
+    <!-- Far Clip Plane Quad -->
+    <polygon points="634,142 650,214 606,274 590,196" fill="#22d3ee" fill-opacity="0.10" stroke="#22d3ee" stroke-width="1.8"/>
+    <!-- Near Clip Plane Quad -->
+    <polygon points="548,171 552,186 543,198 539,182" fill="none" stroke="#a855f7" stroke-width="1.3"/>
+    <!-- Optical Center Ray -->
+    <line x1="526" y1="178" x2="620" y2="208" stroke="#facc15" stroke-width="1.3" stroke-dasharray="4,3"/>
+    <text x="580" y="134" fill="#22d3ee" font-family="monospace" font-size="10.5" font-weight="bold">wrist_rgbd_cam (64° FOV)</text>
+  </g>
+
+  <!-- Internal Kinematic Skeleton Dashed Bones -->
+  <polyline points="385,410 385,374 360,235 477,193 534,206 576,221" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4,3"/>
+
+  <!-- X-Ray Glowing Gold Inertia CoM Spheres -->
+  <circle cx="385" cy="409" r="9.5" fill="url(#comSphere)"/>
+  <circle cx="385" cy="374" r="7.5" fill="url(#comSphere)"/>
+  <circle cx="372" cy="296" r="8.0" fill="url(#comSphere)"/>
+  <circle cx="422" cy="213" r="7.2" fill="url(#comSphere)"/>
+  <circle cx="505" cy="200" r="6.0" fill="url(#comSphere)"/>
+  <circle cx="556" cy="215" r="5.5" fill="url(#comSphere)"/>
+  <circle cx="514" cy="176" r="4.5" fill="url(#comSphere)"/>
+
+  <!-- RGB XYZ Joint Coordinate Triads -->
+  <!-- Shoulder Triad -->
+  <g stroke-width="2.1" stroke-linecap="round">
+    <line x1="385" y1="354" x2="407" y2="362" stroke="#f43f5e"/>
+    <line x1="385" y1="354" x2="367" y2="364" stroke="#22c55e"/>
+    <line x1="385" y1="354" x2="385" y2="330" stroke="#38bdf8"/>
+  </g>
+  <!-- Elbow Triad -->
+  <g stroke-width="2.1" stroke-linecap="round">
+    <line x1="360" y1="235" x2="382" y2="227" stroke="#f43f5e"/>
+    <line x1="360" y1="235" x2="344" y2="245" stroke="#22c55e"/>
+    <line x1="360" y1="235" x2="356" y2="212" stroke="#38bdf8"/>
+  </g>
+  <!-- Wrist Triad -->
+  <g stroke-width="2.0" stroke-linecap="round">
+    <line x1="477" y1="193" x2="498" y2="198" stroke="#f43f5e"/>
+    <line x1="477" y1="193" x2="466" y2="206" stroke="#22c55e"/>
+    <line x1="477" y1="193" x2="480" y2="172" stroke="#38bdf8"/>
+  </g>
+  <!-- EE Triad -->
+  <g stroke-width="2.0" stroke-linecap="round">
+    <line x1="576" y1="221" x2="596" y2="227" stroke="#f43f5e"/>
+    <line x1="576" y1="221" x2="566" y2="234" stroke="#22c55e"/>
+    <line x1="576" y1="221" x2="581" y2="202" stroke="#38bdf8"/>
+  </g>
+
+  <!-- Left Panel: Interactive Joint Angle Sliders -->
+  <rect x="14" y="68" width="218" height="438" rx="11" fill="#0d1526" fill-opacity="0.88" stroke="#223454"/>
+  <text x="28" y="92" fill="#22d3ee" font-family="monospace" font-size="11.5" font-weight="bold">JOINT ANGLE SLIDERS</text>
+  <rect x="168" y="77" width="50" height="20" rx="5" fill="#17253d" stroke="#344c73"/>
+  <text x="193" y="91" text-anchor="middle" fill="#cbd5e1" font-family="monospace" font-size="10">Zero</text>
+
+  <!-- Slider 1 -->
+  <rect x="24" y="106" width="198" height="54" rx="7" fill="#080e1a" stroke="#1b2b46"/>
+  <text x="33" y="123" fill="#e2e8f0" font-family="monospace" font-size="11" font-weight="bold">shoulder_pan</text>
+  <text x="212" y="123" text-anchor="end" fill="#22d3ee" font-family="monospace" font-size="10.5">+0.320 rad</text>
+  <rect x="33" y="134" width="180" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="33" y="134" width="102" height="5" rx="2.5" fill="#22d3ee"/>
+  <circle cx="135" cy="136.5" r="5.5" fill="#f8fafc" stroke="#06b6d4" stroke-width="2"/>
+  <text x="33" y="152" fill="#64748b" font-family="monospace" font-size="9">-2.62 .. +2.62 (revolute Z)</text>
+
+  <!-- Slider 2 -->
+  <rect x="24" y="168" width="198" height="54" rx="7" fill="#080e1a" stroke="#1b2b46"/>
+  <text x="33" y="185" fill="#e2e8f0" font-family="monospace" font-size="11" font-weight="bold">shoulder_lift</text>
+  <text x="212" y="185" text-anchor="end" fill="#22d3ee" font-family="monospace" font-size="10.5">-0.380 rad</text>
+  <rect x="33" y="196" width="180" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="33" y="196" width="72" height="5" rx="2.5" fill="#22d3ee"/>
+  <circle cx="105" cy="198.5" r="5.5" fill="#f8fafc" stroke="#06b6d4" stroke-width="2"/>
+  <text x="33" y="214" fill="#64748b" font-family="monospace" font-size="9">-1.85 .. +1.85 (revolute Y)</text>
+
+  <!-- Slider 3 -->
+  <rect x="24" y="230" width="198" height="54" rx="7" fill="#080e1a" stroke="#1b2b46"/>
+  <text x="33" y="247" fill="#e2e8f0" font-family="monospace" font-size="11" font-weight="bold">elbow_flex</text>
+  <text x="212" y="247" text-anchor="end" fill="#22d3ee" font-family="monospace" font-size="10.5">+0.680 rad</text>
+  <rect x="33" y="258" width="180" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="33" y="258" width="124" height="5" rx="2.5" fill="#22d3ee"/>
+  <circle cx="157" cy="260.5" r="5.5" fill="#f8fafc" stroke="#06b6d4" stroke-width="2"/>
+  <text x="33" y="276" fill="#64748b" font-family="monospace" font-size="9">-2.25 .. +1.95 (revolute Y)</text>
+
+  <!-- Slider 4 -->
+  <rect x="24" y="292" width="198" height="54" rx="7" fill="#080e1a" stroke="#1b2b46"/>
+  <text x="33" y="309" fill="#e2e8f0" font-family="monospace" font-size="11" font-weight="bold">wrist_flex</text>
+  <text x="212" y="309" text-anchor="end" fill="#22d3ee" font-family="monospace" font-size="10.5">+0.240 rad</text>
+  <rect x="33" y="320" width="180" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="33" y="320" width="101" height="5" rx="2.5" fill="#22d3ee"/>
+  <circle cx="134" cy="322.5" r="5.5" fill="#f8fafc" stroke="#06b6d4" stroke-width="2"/>
+  <text x="33" y="338" fill="#64748b" font-family="monospace" font-size="9">-1.90 .. +1.90 (revolute Y)</text>
+
+  <!-- Slider 5 -->
+  <rect x="24" y="354" width="198" height="54" rx="7" fill="#080e1a" stroke="#1b2b46"/>
+  <text x="33" y="371" fill="#e2e8f0" font-family="monospace" font-size="11" font-weight="bold">wrist_roll</text>
+  <text x="212" y="371" text-anchor="end" fill="#22d3ee" font-family="monospace" font-size="10.5">+0.000 rad</text>
+  <rect x="33" y="382" width="180" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="33" y="382" width="90" height="5" rx="2.5" fill="#22d3ee"/>
+  <circle cx="123" cy="384.5" r="5.5" fill="#f8fafc" stroke="#06b6d4" stroke-width="2"/>
+  <text x="33" y="400" fill="#64748b" font-family="monospace" font-size="9">-3.14 .. +3.14 (revolute X)</text>
+
+  <!-- Slider 6 -->
+  <rect x="24" y="416" width="198" height="54" rx="7" fill="#080e1a" stroke="#1b2b46"/>
+  <text x="33" y="433" fill="#e2e8f0" font-family="monospace" font-size="11" font-weight="bold">gripper_jaw</text>
+  <text x="212" y="433" text-anchor="end" fill="#22d3ee" font-family="monospace" font-size="10.5">+0.350 rad</text>
+  <rect x="33" y="444" width="180" height="5" rx="2.5" fill="#1e293b"/>
+  <rect x="33" y="444" width="69" height="5" rx="2.5" fill="#22d3ee"/>
+  <circle cx="102" cy="446.5" r="5.5" fill="#f8fafc" stroke="#06b6d4" stroke-width="2"/>
+  <text x="33" y="462" fill="#64748b" font-family="monospace" font-size="9">-0.15 .. +1.15 (revolute Z)</text>
+
+  <text x="123" y="492" text-anchor="middle" fill="#8b9bb4" font-family="monospace" font-size="9.5">SE(3) Rodrigues Real-Time FK</text>
+
+  <!-- Right Panel 1: End-Effector & CoM Telemetry -->
+  <rect x="642" y="68" width="224" height="178" rx="11" fill="#0d1526" fill-opacity="0.88" stroke="#223454"/>
+  <text x="656" y="91" fill="#22d3ee" font-family="monospace" font-size="11.5" font-weight="bold">SE(3) POSE TELEMETRY</text>
+
+  <text x="656" y="114" fill="#8b9bb4" font-family="monospace" font-size="10.5">EE Link</text>
+  <text x="852" y="114" text-anchor="end" fill="#fbbf24" font-family="monospace" font-size="10.5">gripper_link</text>
+
+  <text x="656" y="134" fill="#8b9bb4" font-family="monospace" font-size="10.5">EE XYZ</text>
+  <text x="852" y="134" text-anchor="end" fill="#f8fafc" font-family="monospace" font-size="10.5">+0.214, +0.070, +0.246</text>
+
+  <text x="656" y="154" fill="#8b9bb4" font-family="monospace" font-size="10.5">EE RPY</text>
+  <text x="852" y="154" text-anchor="end" fill="#f8fafc" font-family="monospace" font-size="10.5">+11.2°, +30.9°, +38.4°</text>
+
+  <text x="656" y="174" fill="#8b9bb4" font-family="monospace" font-size="10.5">Total Mass</text>
+  <text x="852" y="174" text-anchor="end" fill="#f8fafc" font-family="monospace" font-size="10.5">2.495 kg</text>
+
+  <text x="656" y="194" fill="#8b9bb4" font-family="monospace" font-size="10.5">Global CoM</text>
+  <text x="852" y="194" text-anchor="end" fill="#34d399" font-family="monospace" font-size="10.5">+0.048, +0.015, +0.129</text>
+
+  <text x="656" y="214" fill="#8b9bb4" font-family="monospace" font-size="10.5">Max Reach</text>
+  <text x="852" y="214" text-anchor="end" fill="#22d3ee" font-family="monospace" font-size="10.5">0.495 m</text>
+
+  <text x="656" y="234" fill="#8b9bb4" font-family="monospace" font-size="10.5">Cam Sensor</text>
+  <text x="852" y="234" text-anchor="end" fill="#c084fc" font-family="monospace" font-size="10.5">0.035..0.34m RGB-D</text>
+
+  <!-- Right Panel 2: SPD Inertia & Physics Audit Drawer -->
+  <rect x="642" y="256" width="224" height="250" rx="11" fill="#0d1526" fill-opacity="0.88" stroke="#223454"/>
+  <text x="656" y="279" fill="#22d3ee" font-family="monospace" font-size="11.5" font-weight="bold">SPD INERTIA &amp; PHYSICS</text>
+
+  <rect x="654" y="291" width="200" height="32" rx="6" fill="#091f1b" stroke="#10b981" stroke-opacity="0.5"/>
+  <text x="663" y="305" fill="#34d399" font-family="monospace" font-size="10" font-weight="bold">URDF003 Sylvester SPD</text>
+  <text x="663" y="318" fill="#94a3b8" font-family="monospace" font-size="9.5">Δ1&gt;0, Δ2&gt;0, det(I)&gt;0 (8/8)</text>
+
+  <rect x="654" y="329" width="200" height="32" rx="6" fill="#091f1b" stroke="#10b981" stroke-opacity="0.5"/>
+  <text x="663" y="343" fill="#34d399" font-family="monospace" font-size="10" font-weight="bold">URDF004 Triangle Ineq.</text>
+  <text x="663" y="356" fill="#94a3b8" font-family="monospace" font-size="9.5">λ1 + λ2 ≥ λ3 verified (8/8)</text>
+
+  <rect x="654" y="367" width="200" height="32" rx="6" fill="#091f1b" stroke="#10b981" stroke-opacity="0.5"/>
+  <text x="663" y="381" fill="#34d399" font-family="monospace" font-size="10" font-weight="bold">URDF001-002 Tree &amp; Mass</text>
+  <text x="663" y="394" fill="#94a3b8" font-family="monospace" font-size="9.5">Acyclic tree · 0 orphan links</text>
+
+  <rect x="654" y="405" width="200" height="32" rx="6" fill="#091f1b" stroke="#10b981" stroke-opacity="0.5"/>
+  <text x="663" y="419" fill="#34d399" font-family="monospace" font-size="10" font-weight="bold">URDF005-008 Joints/Geom</text>
+  <text x="663" y="432" fill="#94a3b8" font-family="monospace" font-size="9.5">Unit axes · Limits · Collisions</text>
+
+  <rect x="654" y="443" width="200" height="50" rx="6" fill="#0a1220" stroke="#1e3a5f"/>
+  <text x="663" y="459" fill="#38bdf8" font-family="monospace" font-size="10" font-weight="bold">Sim-to-Real Targets</text>
+  <text x="663" y="474" fill="#cbd5e1" font-family="monospace" font-size="9.5">MuJoCo · Isaac Lab · Gazebo</text>
+  <text x="663" y="487" fill="#8b9bb4" font-family="monospace" font-size="9">Zero ROS2 · Zero External Deps</text>
+
+  <!-- Viewport Legend Footer -->
+  <rect x="246" y="474" width="382" height="30" rx="8" fill="#0d1526" fill-opacity="0.88" stroke="#223454"/>
+  <circle cx="262" cy="489" r="4" fill="#f43f5e"/><text x="270" y="493" fill="#cbd5e1" font-family="monospace" font-size="10">+X</text>
+  <circle cx="296" cy="489" r="4" fill="#22c55e"/><text x="304" y="493" fill="#cbd5e1" font-family="monospace" font-size="10">+Y</text>
+  <circle cx="330" cy="489" r="4" fill="#38bdf8"/><text x="338" y="493" fill="#cbd5e1" font-family="monospace" font-size="10">+Z</text>
+  <circle cx="368" cy="489" r="4" fill="#f59e0b"/><text x="377" y="493" fill="#cbd5e1" font-family="monospace" font-size="10">Inertia CoM</text>
+  <circle cx="462" cy="489" r="4" fill="#22d3ee"/><text x="471" y="493" fill="#cbd5e1" font-family="monospace" font-size="10">Camera Frustum</text>
+  <circle cx="574" cy="489" r="4" fill="#10b981"/><text x="583" y="493" fill="#cbd5e1" font-family="monospace" font-size="10">Plumb</text>
+</svg>
