@@ -11,6 +11,8 @@
 [![ROS2 Free](https://img.shields.io/badge/ROS2-not%20required-06b6d4.svg)](#核心特性)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b.svg)](LICENSE)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-chuanfeng-he-urdf-xray-ab0a59cb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-chuanfeng-he-urdf-xray-ab0a59cb)
+
 [**English**](README.md) | [**简体中文**](README.zh-CN.md)
 
 <br/>
